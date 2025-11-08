@@ -1,0 +1,142 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Background with glowing animation */
+body {
+    height: 100vh;
+    background: radial-gradient(circle at top left, #3b3b98, #000);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: hidden;
+}
+
+.background .glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(131, 58, 180, 0.7);
+    border-radius: 50%;
+    filter: blur(100px);
+    animation: move1 8s infinite alternate ease-in-out;
+}
+
+.background .glow2 {
+    background: rgba(252, 176, 69, 0.6);
+    animation: move2 10s infinite alternate ease-in-out;
+}
+
+@keyframes move1 {
+    0% { top: 10%; left: 5%; }
+    100% { top: 60%; left: 70%; }
+}
+
+@keyframes move2 {
+    0% { top: 50%; right: 5%; }
+    100% { top: 10%; right: 70%; }
+}
+
+/* Headings */
+.title {
+    color: #fff;
+    font-size: 2.2rem;
+    margin-top: 60px;
+    text-shadow: 0 0 10px #00e0ff;
+}
+
+.subtitle {
+    color: #d6d6d6;
+    margin-bottom: 30px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* Glass-style form */
+.form-container {
+    width: 350px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.4);
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Inputs and labels */
+form h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+label {
+    color: #fff;
+    font-weight: 500;
+    font-size: 14px;
+    margin-top: 10px;
+    display: block;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: black;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 10px #00e0ff;
+}
+
+/* Skills section */
+.skills {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.skills label {
+    font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Button */
+.submit-btn {
+    width: 100%;
+    background: linear-gradient(90deg, #833AB4, #FD1D1D, #FCB045);
+    color: #fff;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.submit-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #FCB045;
+}
